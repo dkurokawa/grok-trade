@@ -18,7 +18,7 @@ cffi==2.1.1
     # via cryptography
 charset-normalizer==3.5.1
     # via requests
-coverage==7.16.1
+coverage[toml]==7.16.1
     # via pytest-cov
 cryptography==50.0.1
     # via moto
@@ -45,7 +45,7 @@ librt==0.15.0
     # via mypy
 markupsafe==3.0.3
     # via werkzeug
-moto==5.2.3
+moto[dynamodb]==5.2.3
     # via -r requirements-dev.in
 mypy==2.3.1
     # via -r requirements-dev.in
@@ -91,8 +91,6 @@ s3transfer==0.19.2
     # via boto3
 six==1.17.0
     # via python-dateutil
-tomli==2.4.1
-    # via coverage
 typing-extensions==4.16.0
     # via
     #   anyio
@@ -104,7 +102,7 @@ urllib3==2.8.0
     #   docker
     #   requests
     #   responses
-werkzeug==3.1.8
+werkzeug==3.1.9
     # via moto
 xmltodict==1.0.4
     # via moto
